@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>نموذج طلب بيانات</title>
+<meta name="claude:search" content="نموذج عربي لتعبئة طلب خدمة: اسم المبلغ وطالب التنسيق والخدمة والفترة بالهجري، ويحسب المدة ويحولها للميلادي، ويعرض النتيجة نصاً جاهزاً للنسخ مع سجل محفوظ.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="نموذج الطلب">
+<meta name="theme-color" content="#0f6e56">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADCklEQVR4nO3cy3FbRxBA0UeX9lJ0VBZyLA7D2TkELbhRFXRhs4pDdMPnRNAzuJjC+5AvX3+8XvA7fzx6AOYSB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQxEH68ugB3uGfv/5+9Agf49uf3x89wn/ysuLfPj1NFr+an8j0OJ4yi19NTmT0b46nL+Oavca5cUzetY81dqVD4xi7X4fMXO/QOJhgYhwzv0anDVz1xDgYYlwcA79An2ba2sfFwRziIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIG36W9nfmvwXY9e8N//eZffJMbyMa8OEdyyOY8u+b5nz1uI4OE0cJHGQFsex5UJgy5y3Fsdxbdj3+RPesf4+x+rdH273ycFR4iCJgyQOkjhI4iCJgyQOkjhI4iCJg7T+2crw96xWP/rZfXIML+PaMOEdi+PYsu9b5ry1OA5OEwdJHKTFcWy5ENgy563FcVwb9n3+hHesv8+xeveH231ycJQ4SOIgiYMkDpI4SOIgiYMkDpI4SOIgrX+2Mvw9q9WPfnafHMPLuDZMeMfiOLbs+5Y5by2Og9PEQRIHaXEcWy4Etsx5a3Ec14Z9nz/hHevvc6ze/eF2nxwcJQ6SOEjiIImDJA6SOEjiIImDJA6SOEjrn60ces/KI5tr+8lx7g28ve/2faDFcZz+/PSxOA5OEwdJHKTFcZy+oHDBsjiO6+Tnp4zrCe5z+BTP2X1ycJQ4SOIgiYMkDpI4SOIgjYvj//wsdNrax8XBHBPjmPYF+hwDVz0xDoYYGsfAr9FRM9c7NI5r6n6dMHalc+O4Bu/aB5q8xpevP14fPcO/e8rn8pOzeLMjjjdPk8j8LN5sioNPNvo3B48lDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIg/QTaiXgP1vy2ZQAAAABJRU5ErkJggg==">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1a1d21;--muted:#6b7280;--line:#d9dde3;--accent:#0f6e56;--accent-text:#fff;--err:#b42318;--head:#eef1f4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161a;--card:#1e2126;--text:#eceff3;--muted:#9aa3ae;--line:#343a42;--accent:#2bb38f;--accent-text:#06231b;--err:#f97066;--head:#2a2e35;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14161a;--card:#1e2126;--text:#eceff3;--muted:#9aa3ae;--line:#343a42;--accent:#2bb38f;--accent-text:#06231b;--err:#f97066;--head:#2a2e35;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.6}
+main{max-width:560px;margin:0 auto;padding:16px}
+h1{font-size:1.2rem;margin:8px 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px}
+label{display:block;font-size:.9rem;color:var(--muted);margin:10px 0 4px}
+input,select,textarea{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text)}
+.row{display:flex;gap:8px}.row>div{flex:1}.row>div.w2{flex:2}
+[hidden]{display:none!important}
+.badge{background:#43a043;color:#fff;border-radius:10px;padding:0 8px;font-size:.75rem;margin-inline-start:6px;white-space:nowrap}
+details.item.copied{border-color:#43a043;border-inline-start:4px solid #43a043}
+.dots{display:inline-flex;gap:4px;margin-inline-end:8px;vertical-align:middle}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.25)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8rem;color:var(--muted);margin-top:6px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.modes{display:flex;gap:28px}.modes label.chk{margin:10px 0 2px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.chips button{flex:0 0 auto;min-width:0;padding:6px 14px;border-radius:20px;font-size:.9rem}
+textarea{resize:vertical;min-height:90px}
+.svcs label.chk{margin:4px 0}
+hr{border:0;border-top:1px solid var(--line);margin:14px 0 4px}
+label.chk{display:flex;align-items:center;gap:10px;color:var(--text);font-size:1rem;margin:16px 0 6px;cursor:pointer}
+input[type=checkbox]{width:20px;height:20px;padding:0;accent-color:var(--accent)}
+.hint{font-size:.85rem;color:var(--muted);margin-top:6px}.err{color:var(--err)}
+.out{white-space:pre-wrap;word-break:break-word}
+table.t{width:100%;border-collapse:collapse;margin-top:6px}
+table.t td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;word-break:break-word}
+table.t td:first-child{background:var(--head);font-weight:600;width:36%}
+.btns{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+button{flex:1;min-width:90px;font:inherit;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+button.primary{background:var(--accent);color:var(--accent-text);border-color:var(--accent);font-weight:600}
+details.item{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px}
+summary{cursor:pointer;font-size:.9rem}
+details.item .out{margin-top:8px;font-size:.9rem}
+details.item pre{white-space:pre-wrap;font:inherit;margin:8px 0 0}
+</style>
+</head>
+<body>
+<main>
+<h1>نموذج طلب بيانات</h1>
+<div class="card">
+<label for="msgbox">الصق الرسالة هنا</label>
+<textarea id="msgbox" rows="5" placeholder=""></textarea>
+<div class="btns"><button class="primary" id="extract">استخراج البيانات</button></div>
+<div class="hint" id="xmsg"></div>
+<hr>
+<label for="rep">اسم المبلغ</label>
+<input id="rep" autocomplete="off">
+<label for="req">طالب التنسيق</label>
+<input id="req" autocomplete="off">
+<label>الخدمة المطلوبة</label>
+<div id="services" class="svcs"></div>
+<label for="num">رقم الخدمة</label>
+<input id="num" inputmode="numeric" autocomplete="off">
+<label class="chk"><input type="checkbox" id="usep"> الفترة المطلوبة</label>
+<div id="period" hidden>
+<label for="cal">نوع التاريخ</label>
+<select id="cal"><option value="h">هجري</option><option value="g">ميلادي</option></select>
+<label id="startlbl">بداية الفترة (هجري)</label>
+<div class="row">
+<div><input id="hd" inputmode="numeric" placeholder="اليوم" maxlength="2"></div>
+<div class="w2"><select id="hm"></select></div>
+<div><input id="hy" inputmode="numeric" placeholder="السنة" maxlength="4"></div>
+</div>
+<div class="modes"><label class="chk"><input type="checkbox" id="mbefore"> قبل</label><label class="chk"><input type="checkbox" id="mafter" checked> بعد</label></div>
+<label for="dur">المدة</label>
+<input id="dur" autocomplete="off">
+<div class="chips" id="chips"></div>
+<div class="hint" id="msg"></div>
+</div>
+</div>
+<div class="card"><div class="out" id="out"></div>
+<div class="btns"><button class="primary" id="copy">نسخ النص</button><button id="clear">مسح الحقول</button></div>
+<div class="btns" id="svcbtns" hidden></div>
+</div>
+<div class="card"><b>السجل<span id="logcount"></span></b>
+<div class="legend" id="legend"></div>
+<input id="lq" placeholder="ابحث بالاسم أو الخدمة أو الرقم أو التاريخ" autocomplete="off" style="margin:10px 0 4px"><div id="log" style="margin-top:8px"></div><div class="btns"><button id="xlsx">تصدير Excel</button><button id="tsv">نسخ للإكسل</button><button id="clearlog">مسح السجل</button></div>
+<div class="hint" id="logmsg"></div></div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const HM=["محرم","صفر","ربيع الأول","ربيع الآخر","جمادى الأولى","جمادى الآخرة","رجب","شعبان","رمضان","شوال","ذو القعدة","ذو الحجة"];
+const GM=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+function fillMonths(){const sel=$("hm"),v=sel.value;sel.innerHTML="";($("cal").value==="h"?HM:GM).forEach((n,i)=>{const o=document.createElement("option");o.value=i+1;o.textContent=n;sel.appendChild(o)});if(v)sel.value=v}
+const hf=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura-nu-latn",{timeZone:"UTC",day:"numeric",month:"numeric",year:"numeric"});
+function toH(dt){const p={};hf.formatToParts(dt).forEach(x=>p[x.type]=x.value);return{y:+(p.year||p.relatedYear),m:+p.month,d:+p.day}}
+function toG(y,m,d){
+const est=Date.UTC(622,6,16)+((y-1)*354.367+(m-1)*29.53+d-1)*864e5;
+const base=Math.round(est/864e5)*864e5+12*36e5;
+for(let k=-45;k<=45;k++){const dt=new Date(base+k*864e5);const h=toH(dt);if(h.y===y&&h.m===m&&h.d===d)return dt}
+return null}
+const p2=n=>String(n).padStart(2,"0");
+const fG=dt=>p2(dt.getUTCDate())+"/"+p2(dt.getUTCMonth()+1)+"/"+dt.getUTCFullYear()+"م";
+function digits(s){return s.replace(/[٠-٩]/g,c=>c.charCodeAt(0)-1632).replace(/[۰-۹]/g,c=>c.charCodeAt(0)-1776)}
+function parseDur(s){
+s=digits(s).trim().replace(/[أإآ]/g,"ا").replace(/ة/g,"ه");
+if(!s)return null;
+const m=s.match(/\d+/);let n=m?+m[0]:null;
+const has=r=>r.test(s);
+let u=null;
+if(has(/يومين/)){u="d";n=2}else if(has(/اسبوعين/)){u="w";n=2}else if(has(/شهرين/)){u="m";n=2}else if(has(/سنتين|عامين/)){u="y";n=2}
+else if(has(/يوم|ايام/))u="d";else if(has(/اسبوع|اسابيع/))u="w";else if(has(/شهر|اشهر|شهور/))u="m";else if(has(/سنه|سنوات|عام|اعوام/))u="y";
+if(!u)return null;
+if(n===null)n=1;
+return{n,u}}
+function add(dt,n,u){
+const r=new Date(dt.getTime());
+if(u==="d")r.setUTCDate(r.getUTCDate()+n);
+else if(u==="w")r.setUTCDate(r.getUTCDate()+7*n);
+else{const day=r.getUTCDate();r.setUTCDate(1);r.setUTCMonth(r.getUTCMonth()+(u==="m"?n:12*n));
+const last=new Date(Date.UTC(r.getUTCFullYear(),r.getUTCMonth()+1,0)).getUTCDate();r.setUTCDate(Math.min(day,last))}
+return r}
+const NONE="(....)";
+const SERVICES=["برنت مكالمات شامل","بيانات الجهاز","الشرائح المسجلة","بيانات العميل","تتبع مسار","تحديد الموقع المباشر"];
+let SEL=[];
+const val=v=>v||NONE;
+const nm=s=>{const w=String(s||"").trim().split(/\s+/).filter(Boolean);return w.length>2?w[0]+" "+w[w.length-1]:w.join(" ")};
+const SH={"برنت مكالمات شامل":"برنت","الشرائح المسجلة":"شرائح","تحديد الموقع المباشر":"تحديد"};
+const sh=s=>SH[s]||s;
+const GREET=["السلام عليكم ورحمة الله وبركاته","نأمل تزويدنا بالمطلوب حسب البيان الموضح أدناه"];
+const FIXED=[["اسم المنطقة","منطقة المدينة المنورة"],["اسم الجهة","إدارة التحريات والبحث الجنائي"],["اسم المنسق","مقدم/ نواف بن غازي الشاماني"],["رقم الجوال","0563329990"]];
+function build(OV){const SL=OV||SEL;
+let from=NONE,to=NONE,note="";
+const d=+digits($("hd").value),y=+digits($("hy").value),m=+$("hm").value;
+if($("usep").checked&&d&&y){
+let g;
+if($("cal").value==="h")g=toG(y,m,d);
+else{const t=new Date(Date.UTC(y,m-1,d,12));g=(y>=1900&&t.getUTCFullYear()===y&&t.getUTCMonth()===m-1&&t.getUTCDate()===d)?t:null}
+if(!g)note="تاريخ البداية غير صحيح، تأكد من اليوم والسنة.";
+else{
+from=fG(g);
+const du=parseDur($("dur").value);
+if(du){if($("mbefore").checked){to=fG(g);from=fG(add(add(g,-du.n,du.u),1,"d"))}else to=fG(add(g,du.n,du.u))}
+else if($("dur").value.trim())note="ما فهمت المدة. اكتب مثل: شهر، 10 أيام، أسبوعين.";
+else to="تاريخه";
+}}
+$("msg").textContent=note;$("msg").className="hint"+(note?" err":"");
+return{
+head:val(nm($("rep").value))+"/"+val(SL.map(sh).join("+"))+"/"+val(nm($("req").value)),
+rows:[["الخدمة المطلوبة",[val(SL.join(" + "))]],["رقم الخدمة",[val($("num").value.trim())]]].concat($("usep").checked?[["الفترة المطلوبة",["من: "+from,"إلى: "+to]]]:[],FIXED.map(r=>[r[0],[r[1]]])),
+service:SL.join(" + "),num:$("num").value.trim(),form:snap()};
+}
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+function toText(d){return [d.head].concat(GREET,d.rows.map(r=>r[0]+"\n"+r[1].join("\n"))).join("\n")}
+function toHtml(d,inline){
+const tb=inline?'style="border-collapse:collapse;direction:rtl"':'class="t"';
+const td=(c,first)=>inline?'<td style="border:1px solid #000;padding:6px 10px;'+(first?'font-weight:bold;':'')+'">'+c+'</td>':'<td>'+c+'</td>';
+return '<div dir="rtl"><p>'+esc(d.head)+'</p><p>'+GREET.map(esc).join("<br>")+'</p><table '+tb+'>'+d.rows.map(r=>'<tr>'+td(esc(r[0]),1)+td(r[1].map(esc).join("<br>"))+'</tr>').join("")+'</table></div>'}
+function render(){$("out").textContent=toText(build());renderSvcBtns()}
+function renderSvcBtns(){const box=$("svcbtns");box.innerHTML="";if(SEL.length<2){box.hidden=true;return}box.hidden=false;
+SEL.forEach(s=>{const b=document.createElement("button");b.type="button";b.textContent="نسخ: "+s;
+b.onclick=async()=>{const d=build([s]);d.form=Object.assign({},d.form,{svc:[s]});const ok=await copyPlain(toText(d));if(ok)addLog(d);flash(b,ok,"نسخ: "+s)};box.appendChild(b)})}
+async function copyPlain(t){let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){}if(!ok){try{const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();ok=document.execCommand("copy");a.remove()}catch(e){}}return ok}
+async function copyTable(d){
+const html=toHtml(d,true),text=toText(d);
+try{if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([html],{type:"text/html"}),"text/plain":new Blob([text],{type:"text/plain"})})]);return true}}catch(e){}
+try{const div=document.createElement("div");div.innerHTML=html;div.style.cssText="position:fixed;left:-9999px;top:0";document.body.appendChild(div);const r=document.createRange();r.selectNodeContents(div);const s=getSelection();s.removeAllRanges();s.addRange(r);const ok=document.execCommand("copy");s.removeAllRanges();div.remove();if(ok)return true}catch(e){}
+return copyPlain(text)}
+function flash(b,ok,label){b.textContent=ok?"تم النسخ ✓":"تعذر النسخ";setTimeout(()=>b.textContent=label,1500)}
+const KEY="reqform-log";let LOG=[];
+try{LOG=JSON.parse(localStorage.getItem(KEY)||"[]");if(!Array.isArray(LOG))LOG=[]}catch(e){LOG=[]}
+function saveLog(){try{localStorage.setItem(KEY,JSON.stringify(LOG))}catch(e){}}
+function addLog(d){const k=toText(d);if(LOG[0]&&(LOG[0].text||(LOG[0].head&&toText(LOG[0])))===k){LOG[0].copied=Date.now();saveLog();renderLog();return}LOG.unshift({t:Date.now(),head:d.head,rows:d.rows,service:d.service,num:d.num,form:d.form,copied:Date.now()});LOG=LOG.slice(0,100);saveLog();renderLog()}
+function entrySearch(e){return [entryTitle(e),entrySvcs(e).join(" "),e.num||"",(e.form&&e.form.num)||"",fmtDate(e.t),e.text||"",e.head||"",e.form?[e.form.rep,e.form.req,e.form.num].join(" "):""].join(" ")}
+function renderLog(){
+const box=$("log");box.innerHTML="";$("logcount").textContent=LOG.length?" ("+LOG.length+")":"";
+if(!LOG.length){const h=document.createElement("div");h.className="hint";h.textContent="السجل فاضي. أي نص تنسخه ينحفظ هنا.";box.appendChild(h);return}
+const q=norm($("lq").value||"").trim();const idx=LOG.map((e,i)=>i).filter(i=>!q||norm(entrySearch(LOG[i])).indexOf(q)>=0);
+if(!idx.length){const h=document.createElement("div");h.className="hint";h.textContent="ما فيه نتائج";box.appendChild(h);return}
+idx.forEach(i=>{const e=LOG[i];
+const det=document.createElement("details");det.className="item"+(e.copied?" copied":"");
+const sm=document.createElement("summary");
+let dt="";try{dt=new Date(e.t).toLocaleDateString("ar-SA-u-nu-latn-ca-gregory",{day:"2-digit",month:"2-digit",year:"numeric"})}catch(x){dt=new Date(e.t).toLocaleDateString()}
+sm.append(dots(e),document.createTextNode(entryTitle(e)+" — "+dt));
+if(e.copied){const bd=document.createElement("span");bd.className="badge";bd.textContent="✓ منسوخ";sm.appendChild(bd)}
+const body=document.createElement("div");
+const isNew=!!(e.rows&&e.head);
+const pre=document.createElement("pre");pre.textContent=isNew?toText(e):(e.text||"");body.appendChild(pre);
+const bt=document.createElement("div");bt.className="btns";
+const mk=(label,fn)=>{const b=document.createElement("button");b.textContent=label;b.onclick=()=>fn(b,label);return b};
+bt.append(mk("تعديل",()=>editEntry(e)));
+bt.append(mk("نسخ",async(b,l)=>{const ok=await copyPlain(isNew?toText(e):e.text||"");if(ok){e.copied=Date.now();saveLog();renderLog()}else flash(b,false,l)}));
+bt.append(mk("حذف",()=>{LOG.splice(i,1);saveLog();renderLog()}));
+det.append(sm,body,bt);box.appendChild(det)})}
+function setToday(withDay){const n=new Date();const now=new Date(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate(),12));if($("cal").value==="h"){const h=toH(now);$("hy").value=h.y;$("hm").value=h.m;if(withDay)$("hd").value=h.d}else{$("hy").value=n.getFullYear();$("hm").value=n.getMonth()+1;if(withDay)$("hd").value=n.getDate()}}
+["rep","req","num","hd","hm","hy","dur"].forEach(i=>{$(i).addEventListener("input",render);$(i).addEventListener("change",render)});
+$("mbefore").addEventListener("change",()=>{$("mafter").checked=!$("mbefore").checked;render()});
+$("mafter").addEventListener("change",()=>{$("mbefore").checked=!$("mafter").checked;render()});
+["شهر","١٥ يوم","١٠ أيام","٥ أيام"].forEach(t=>{const b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=()=>{$("dur").value=t;render()};$("chips").appendChild(b)});
+$("usep").addEventListener("change",()=>{$("period").hidden=!$("usep").checked;render()});
+$("cal").addEventListener("change",()=>{fillMonths();setToday();$("hd").value="";$("startlbl").textContent="بداية الفترة ("+($("cal").value==="h"?"هجري":"ميلادي")+")";render()});
+$("copy").addEventListener("click",async()=>{const d=build(),ok=await copyPlain(toText(d));if(ok)addLog(d);flash($("copy"),ok,"نسخ النص")});
+$("clear").addEventListener("click",()=>{["rep","req","num","hd","dur","msgbox"].forEach(i=>$(i).value="");setSel([]);$("xmsg").textContent="";$("mbefore").checked=false;$("mafter").checked=true;$("usep").checked=false;$("period").hidden=true;setToday();render()});
+let armed=false;
+$("clearlog").addEventListener("click",()=>{const b=$("clearlog");if(!armed){armed=true;b.textContent="اضغط مرة ثانية للتأكيد";setTimeout(()=>{armed=false;b.textContent="مسح السجل"},3000);return}armed=false;LOG=[];saveLog();renderLog();b.textContent="مسح السجل"});
+function snap(){return{rep:$("rep").value.trim(),req:$("req").value.trim(),num:$("num").value.trim(),svc:SEL.slice(),usep:$("usep").checked,cal:$("cal").value,hd:$("hd").value,hm:$("hm").value,hy:$("hy").value,dur:$("dur").value,before:$("mbefore").checked}}
+function loadForm(f){
+$("rep").value=f.rep||"";$("req").value=f.req||"";$("num").value=f.num||"";
+setSel(f.svc||[]);
+$("usep").checked=!!f.usep;$("period").hidden=!f.usep;
+$("cal").value=f.cal||"h";fillMonths();
+$("startlbl").textContent="بداية الفترة ("+($("cal").value==="h"?"هجري":"ميلادي")+")";
+if(f.hm)$("hm").value=f.hm;
+$("hy").value=f.hy||"";$("hd").value=f.hd||"";if(!f.hy)setToday();
+$("dur").value=f.dur||"";$("mbefore").checked=!!f.before;$("mafter").checked=!f.before;
+$("xmsg").textContent="تم تحميل الطلب للتعديل. عدّل وانسخ ليتحفظ كطلب جديد";
+render();window.scrollTo(0,0)}
+/*XLSX*/
+function crc32(b){let t=crc32.t,c;if(!t){t=crc32.t=[];for(let n=0;n<256;n++){c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}}let r=-1;for(let i=0;i<b.length;i++)r=t[(r^b[i])&255]^(r>>>8);return(r^-1)>>>0}
+function zipStore(files){
+const enc=new TextEncoder(),chunks=[],central=[];let off=0;
+const w16=(a,v)=>a.push(v&255,(v>>8)&255),w32=(a,v)=>a.push(v&255,(v>>>8)&255,(v>>>16)&255,(v>>>24)&255);
+files.forEach(f=>{const nm=enc.encode(f.name),d=enc.encode(f.text),crc=crc32(d);
+const hd=[];w32(hd,0x04034b50);w16(hd,20);w16(hd,0x0800);w16(hd,0);w16(hd,0);w16(hd,0x21);w32(hd,crc);w32(hd,d.length);w32(hd,d.length);w16(hd,nm.length);w16(hd,0);
+chunks.push(new Uint8Array(hd),nm,d);
+const c=[];w32(c,0x02014b50);w16(c,20);w16(c,20);w16(c,0x0800);w16(c,0);w16(c,0);w16(c,0x21);w32(c,crc);w32(c,d.length);w32(c,d.length);w16(c,nm.length);w16(c,0);w16(c,0);w16(c,0);w16(c,0);w32(c,0);w32(c,off);
+central.push(new Uint8Array(c),nm);
+off+=hd.length+nm.length+d.length});
+let cs=0;central.forEach(x=>{cs+=x.length});
+const e=[];w32(e,0x06054b50);w16(e,0);w16(e,0);w16(e,files.length);w16(e,files.length);w32(e,cs);w32(e,off);w16(e,0);
+return new Blob(chunks.concat(central,[new Uint8Array(e)]),{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"})}
+function makeXlsx(rows){
+const X=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g,"");
+const L=i=>String.fromCharCode(65+i);
+const body=rows.map((row,ri)=>'<row r="'+(ri+1)+'">'+row.map((v,ci)=>'<c r="'+L(ci)+(ri+1)+'" t="inlineStr"'+(ri===0?' s="1"':'')+'><is><t xml:space="preserve">'+X(v)+'</t></is></c>').join("")+'</row>').join("");
+const NS='http://schemas.openxmlformats.org/spreadsheetml/2006/main',RN='http://schemas.openxmlformats.org/officeDocument/2006/relationships',PR='http://schemas.openxmlformats.org/package/2006/relationships',HD='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+const widths=[14,22,22,18,44];
+return zipStore([
+{name:"[Content_Types].xml",text:HD+'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>'},
+{name:"_rels/.rels",text:HD+'<Relationships xmlns="'+PR+'"><Relationship Id="rId1" Type="'+RN+'/officeDocument" Target="xl/workbook.xml"/></Relationships>'},
+{name:"xl/workbook.xml",text:HD+'<workbook xmlns="'+NS+'" xmlns:r="'+RN+'"><sheets><sheet name="السجل" sheetId="1" r:id="rId1"/></sheets></workbook>'},
+{name:"xl/_rels/workbook.xml.rels",text:HD+'<Relationships xmlns="'+PR+'"><Relationship Id="rId1" Type="'+RN+'/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="'+RN+'/styles" Target="styles.xml"/></Relationships>'},
+{name:"xl/styles.xml",text:HD+'<styleSheet xmlns="'+NS+'"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>'},
+{name:"xl/worksheets/sheet1.xml",text:HD+'<worksheet xmlns="'+NS+'"><sheetViews><sheetView rightToLeft="1" workbookViewId="0"/></sheetViews><cols>'+widths.map((w,i)=>'<col min="'+(i+1)+'" max="'+(i+1)+'" width="'+w+'" customWidth="1"/>').join("")+'</cols><sheetData>'+body+'</sheetData></worksheet>'}
+])}
+function fmtDate(t){try{return new Date(t).toLocaleDateString("ar-SA-u-nu-latn-ca-gregory",{day:"2-digit",month:"2-digit",year:"numeric"}).replace(/[\u200e\u200f]/g,"")}catch(x){return new Date(t).toLocaleDateString()}}
+function logRows(){
+const rows=[["التاريخ","اسم المبلغ","طالب الخدمة","رقم الخدمة","الخدمة المطلوبة"]];
+LOG.forEach(e=>{const p=entryParts(e),f=e.form;rows.push([fmtDate(e.t),p[0]||"",p[1]||"",(f&&f.num)||e.num||"",entrySvcs(e).join(" + ")])});
+return rows}
+/*END*/
+const SVC_COLOR={"تحديد الموقع المباشر":"#e53935","برنت مكالمات شامل":"#1e88e5","تتبع مسار":"#fdd835","بيانات الجهاز":"#43a043","بيانات العميل":"#43a043","الشرائح المسجلة":"#8e44ad"};
+function entrySvcs(e){return e.form&&e.form.svc?e.form.svc:(e.service||"").split(" + ").filter(Boolean)}
+function dots(e){const seen={},w=document.createElement("span");w.className="dots";entrySvcs(e).forEach(s=>{const c=SVC_COLOR[s];if(!c||seen[c])return;seen[c]=1;const d=document.createElement("span");d.className="dot";d.style.background=c;d.title=s;w.appendChild(d)});return w}
+function buildLegend(){const lg=$("legend");[["#e53935","تحديد"],["#1e88e5","برنت"],["#fdd835","تتبع"],["#43a043","بيانات"],["#8e44ad","شرائح"]].forEach(a=>{const s=document.createElement("span"),d=document.createElement("span");d.className="dot";d.style.background=a[0];s.append(d,document.createTextNode(a[1]));lg.appendChild(s)})}
+function entryParts(e){
+if(e.form)return[e.form.rep,e.form.req];
+const p=(e.head||"").split("/"),cl=x=>x&&x.trim()!==NONE?x.trim():"";
+return[cl(p[0]),cl(p[2])]}
+function entryTitle(e){const p=entryParts(e);return(nm(p[0])||"بدون اسم مبلغ")+" / "+(nm(p[1])||"بدون طالب")}
+function editEntry(e){
+if(e.form){loadForm(e.form);return}
+const p=entryParts(e);
+loadForm({rep:p[0],req:p[1],num:e.num||"",svc:(e.service||"").split(" + ").filter(s=>SERVICES.indexOf(s)>=0),usep:false,cal:"h",before:false})}
+function buildServices(){const box=$("services");SERVICES.forEach(s=>{const l=document.createElement("label");l.className="chk";const c=document.createElement("input");c.type="checkbox";c.value=s;c.addEventListener("change",()=>{if(c.checked){if(SEL.indexOf(s)<0)SEL.push(s)}else SEL=SEL.filter(x=>x!==s);render()});l.append(c,document.createTextNode(" "+s));box.appendChild(l)})}
+function setSel(list){SEL=list.slice();$("services").querySelectorAll("input").forEach(c=>{c.checked=SEL.indexOf(c.value)>=0})}
+function norm(s){return digits(s).replace(/[\u064B-\u065F\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").toLowerCase()}
+function classify(lab){lab=norm(lab);if(/قضيه/.test(lab))return"case";if(/طالب|تنسيق/.test(lab))return"req";if(/مبلغ/.test(lab))return"rep";if(/رقم|جوال|هاتف|موبايل/.test(lab))return"num";if(/مده|فتره/.test(lab))return"per";if(/خدمه|مطلوب/.test(lab))return"svc";return null}
+const SVK=[[0,/برنت/],[1,/جهاز/],[2,/شرائح|شرايح|شريح/],[3,/عميل/],[4,/تتبع|مسار/],[5,/تحديد|موقع/]];
+function matchServices(v){v=norm(v);return SVK.map(function(a){const m=v.search(a[1]);return m<0?null:[m,SERVICES[a[0]]]}).filter(Boolean).sort(function(a,b){return a[0]-b[0]}).map(function(x){return x[1]})}
+function periodInfo(ln){
+const n0=norm(ln),today=/اليوم/.test(n0);
+const du=parseDur(ln.replace(/تاريخ\s*اليوم|اليوم/g," "));
+if(!du&&!today)return null;
+const W={d:"يوم",w:"اسبوع",m:"شهر",y:"سنه"};
+let mode=null;
+if(/سابق|قبل|ماضي/.test(n0))mode="before";else if(/لاحق|بعد|قادم|التالي/.test(n0))mode="after";else if(today)mode="before";
+return{dur:du?(du.n===1?W[du.u]:du.n+" "+W[du.u]):null,today:today,mode:mode}}
+function parseHDate(s){const m0=digits(String(s)).match(/(\d{1,4})\D+(\d{1,2})\D+(\d{1,4})/);if(!m0)return null;const a0=+m0[1],b0=+m0[2],c0=+m0[3];let yy,mm,dd;if(m0[1].length<=2){dd=a0;mm=b0;yy=c0}else{yy=a0;mm=b0;dd=c0}
+if(yy>=1900){const t=new Date(Date.UTC(yy,mm-1,dd,12));if(mm<1||mm>12||t.getUTCDate()!==dd||t.getUTCMonth()!==mm-1)return null;return{y:yy,m:mm,d:dd,greg:true}}
+return parseHijri(s)}
+function parseHijri(s){const m=digits(String(s)).match(/(\d{1,4})\D+(\d{1,2})\D+(\d{1,4})/);if(!m)return null;const a=+m[1],b=+m[2],c=+m[3];let y,mo,d;if(m[1].length<=2){d=a;mo=b;y=c}else{y=a;mo=b;d=c}if(y<100||mo<1||mo>12||d<1||d>30)return null;return{y:y,m:mo,d:d}}
+function parseMsg(raw){
+const out={};const lines=digits(raw).split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
+lines.forEach((ln,idx)=>{
+if(/^\d[\d\s]{7,}$/.test(ln)){out.numAlt=ln.replace(/\s+/g,"");return}
+const parts=ln.split("/");
+const pm=ln.match(/^\s*(من|الى|إلى|حتى)\s*[:：]\s*(.+)$/);if(pm){const dd=parseHDate(pm[2]);if(dd){if(pm[1]==="من")out.hFrom=dd;else out.hTo=dd}return}
+if(parts.length===3&&idx<=1&&!classify(parts[0])){out.rep=parts[0].trim();out.svcText=parts[1];out.req=parts[2].trim();return}
+const nm2=ln.match(/^((?:ال)?رقم[^\/:：\d]*?)\s+(\d[\d\s]{4,})$/);if(nm2){const v3=nm2[2].replace(/\s+/g,"");if(/خدمه/.test(norm(nm2[1])))out.numSvc=v3;else out.numAlt=v3;return}
+const m=ln.match(/^([^\/:：]+?)\s*[\/:：]\s*([\s\S]+)$/);
+if(m){const k=classify(m[1]),v=m[2].trim();if(k==="num"){const v2=v.replace(/\s+/g,"");if(/خدمه/.test(norm(m[1])))out.numSvc=v2;else out.numAlt=v2}else if(k==="svc"){out.svcText=v;const dm=v.match(/بتاريخ\s*([\d\/\-\.]+)/);if(dm){const dd=parseHDate(dm[1]);if(dd&&!out.hFrom)out.hFrom=dd}}else if(k==="per"){const pi=periodInfo(v);if(pi)out.per=pi}else if(k)out[k]=v;return}
+const pi=periodInfo(ln);if(pi){out.per=pi;return}
+if(idx===0&&ln.indexOf("/")<0)out.rep=ln;
+});
+out.num=[out.numSvc,out.numAlt].filter(function(x){return x&&!/^48/.test(x)})[0]||"";
+if(out.svcText!==undefined)out.svc=matchServices(out.svcText);
+return out}
+function extract(){
+const o=parseMsg($("msgbox").value);let n=0,note="";
+if(o.rep){$("rep").value=o.rep;n++}
+if(o.req){$("req").value=o.req;n++}
+if(o.num){$("num").value=o.num;n++}
+if(o.svc){if(o.svc.length){setSel(o.svc);n++}else note=" · ما انعرفت الخدمة"}
+if(o.hFrom){const H=o.hFrom,GR=!!H.greg,g=GR?new Date(Date.UTC(H.y,H.m-1,H.d,12)):toG(H.y,H.m,H.d);if(g){
+$("usep").checked=true;$("period").hidden=false;$("cal").value=GR?"g":"h";fillMonths();
+$("startlbl").textContent="بداية الفترة ("+(GR?"ميلادي":"هجري")+")";
+$("hd").value=H.d;$("hm").value=H.m;$("hy").value=H.y;
+$("mafter").checked=true;$("mbefore").checked=false;
+if(o.hTo){const T=o.hTo,gt=T.greg?new Date(Date.UTC(T.y,T.m-1,T.d,12)):toG(T.y,T.m,T.d);if(gt){const k=Math.round((gt-g)/864e5);if(k>0)$("dur").value=k+" يوم"}}
+n++}}
+if(o.per){const q=o.per;$("usep").checked=true;$("period").hidden=false;
+if(q.dur)$("dur").value=q.dur;
+if(q.today)setToday(true);
+if(q.mode){$("mbefore").checked=q.mode==="before";$("mafter").checked=q.mode!=="before"}
+n++}
+$("xmsg").textContent=n?("تم استخراج "+n+" من الحقول"+note):"ما لقيت بيانات في الرسالة";
+render()}
+$("extract").addEventListener("click",extract);
+$("lq").addEventListener("input",renderLog);
+function logNote(t){$("logmsg").textContent=t;setTimeout(()=>{$("logmsg").textContent=""},2500)}
+$("xlsx").addEventListener("click",()=>{
+if(!LOG.length){logNote("السجل فاضي");return}
+try{const blob=makeXlsx(logRows());const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="requests-log-"+new Date().toISOString().slice(0,10)+".xlsx";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000);logNote("تم تجهيز ملف Excel")}catch(e){logNote("تعذر التصدير، جرّب زر النسخ للإكسل")}});
+$("tsv").addEventListener("click",async()=>{
+if(!LOG.length){logNote("السجل فاضي");return}
+const t=logRows().map(r=>r.map(c=>String(c).replace(/[\t\r\n]+/g," ")).join("\t")).join("\n");
+logNote(await copyPlain(t)?"تم النسخ، الصقه في Excel":"تعذر النسخ")});
+buildLegend();buildServices();fillMonths();setToday();render();renderLog();
+</script>
+<script>if("serviceWorker" in navigator&&location.protocol.indexOf("http")===0)navigator.serviceWorker.register("sw.js").catch(function(){});</script>
+</body>
+</html>
