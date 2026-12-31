@@ -4,8 +4,13 @@ on:
   workflow_dispatch:
 
   push:
+    branches:
+      - main
     paths:
-      - 'request-form-app-ready/**'
+      - 'index.html'
+      - 'sw.js'
+      - 'manifest*'
+      - 'icon-*.png'
       - '.github/workflows/request-form.yml'
 
 jobs:
@@ -17,25 +22,58 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Java 17
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
-      - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.9'
+      - name: Prepare web app
+        run: |
+          mkdir -p www
+          cp index.html www/
+          for f in sw.js manifest* icon-*.png; do
+            if [ -f "$f" ]; then
+              cp "$f" www/
+            fi
+          done
+
+      - name: Install Capacitor
+        run: |
+          npm init -y
+          npm install --no-audit --no-fund @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
+
+      - name: Configure Capacitor
+        run: |
+          cat > capacitor.config.json <<'EOF'
+          {
+            "appId": "com.ezo70.requestform",
+            "appName": "Request Form",
+            "webDir": "www"
+          }
+          EOF
+
+      - name: Create Android project
+        run: npx cap add android
+
+      - name: Sync application
+        run: npx cap sync android
 
       - name: Build APK
-        working-directory: request-form-app-ready/android
-        run: gradle assembleDebug
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Request-Form-APK
-          path: request-form-app-ready/android/app/build/outputs/apk/debug/app-debug.apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
